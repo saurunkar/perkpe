@@ -39,9 +39,15 @@ env/
 .vscode/
 .idea/
 
-# OS
+# OS & Office Temporary Lock Files
 .DS_Store
 Thumbs.db
+~$*
+
+# Testing & Coverage
+.coverage
+.pytest_cache/
+htmlcov/
 
 # Antigravity State
 .gemini/
